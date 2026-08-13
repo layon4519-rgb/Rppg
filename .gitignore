@@ -1,0 +1,28 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+pubspec.lock
+
+# Carpetas de plataforma generadas por "flutter create ." en el workflow
+# de GitHub Actions (build-apk.yml). No hace falta commitearlas: se
+# regeneran solas en cada corrida. Si compilas localmente y ya las tienes,
+# puedes quitarlas de este archivo sin problema.
+/android/
+/ios/
+/web/
+/linux/
+/macos/
+/windows/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
